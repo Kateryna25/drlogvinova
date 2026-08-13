@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ольга Логвінова — лікар імунолог-пульмонолог</title>
+<meta name="description" content="Ольга Леонідівна Логвінова — лікар імунолог-пульмонолог, доктор медичних наук. Консультації по всьому світу. Понад 5700 пацієнтів за 17 років практики.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fbfaf9;
+    --bg-soft:#f7f0f5;
+    --card:#ffffff;
+    --primary:#7d2c72;
+    --primary-dark:#4f1a48;
+    --primary-light:#f1e0ee;
+    --accent:#d9a5a0;
+    --accent-soft:#f7e9e7;
+    --text:#2b232a;
+    --text-soft:#6b5c68;
+    --line:#e9dfe6;
+    --gold:#c9a24b;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(79,26,72,0.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Manrope',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Lora',serif;
+    font-weight:600;
+    color:var(--primary-dark);
+    line-height:1.25;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .container{
+    max-width:1140px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+  section{padding:88px 0;}
+  .section-label{
+    text-transform:uppercase;
+    letter-spacing:.14em;
+    font-size:12.5px;
+    font-weight:700;
+    color:var(--primary);
+    margin-bottom:12px;
+    display:block;
+  }
+  .section-title{
+    font-size:clamp(28px,3.6vw,40px);
+    margin-bottom:18px;
+  }
+  .section-intro{
+    max-width:640px;
+    color:var(--text-soft);
+    font-size:17px;
+    margin-bottom:48px;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:15px 30px;
+    border-radius:999px;
+    font-weight:700;
+    font-size:15px;
+    cursor:pointer;
+    border:none;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .btn-primary{
+    background:var(--primary);
+    color:#fff;
+    box-shadow:0 10px 24px rgba(125,44,114,0.28);
+  }
+  .btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);}
+  .btn-outline{
+    background:transparent;
+    color:var(--primary-dark);
+    border:1.5px solid var(--primary);
+  }
+  .btn-outline:hover{background:var(--primary-light);}
+
+  /* HEADER */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(251,250,247,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{
+    display:flex;align-items:center;justify-content:space-between;gap:20px;
+    padding:14px 24px;max-width:1240px;margin:0 auto;
+  }
+  .logo{
+    font-family:'Lora',serif;font-weight:600;font-size:16.5px;color:var(--primary-dark);
+    display:flex;align-items:center;gap:10px;
+    flex-shrink:0;white-space:nowrap;line-height:1.2;
+  }
+  .logo-mark{
+    width:36px;height:36px;border-radius:10px;
+    background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+    display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;font-weight:700;
+    flex-shrink:0;
+  }
+  .logo-text{display:flex;flex-direction:column;white-space:nowrap;}
+  .logo small{display:block;font-family:'Manrope',sans-serif;font-weight:500;font-size:11px;color:var(--text-soft);white-space:nowrap;}
+  nav.links{display:flex;gap:22px;align-items:center;flex-wrap:nowrap;}
+  nav.links a{
+    font-size:14px;font-weight:600;color:var(--text-soft);
+    white-space:nowrap;
+    transition:color .15s ease;
+  }
+  nav.links a:hover{color:var(--primary-dark);}
+  .nav-cta{display:flex;align-items:center;gap:12px;flex-shrink:0;}
+  .nav-cta .btn{padding:12px 22px;font-size:14px;white-space:nowrap;}
+  .burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px;flex-shrink:0;}
+  .burger span{width:24px;height:2px;background:var(--primary-dark);border-radius:2px;}
+
+  /* HERO */
+  .hero{
+    padding:64px 0 88px;
+    background:
+      radial-gradient(circle at 85% 10%, rgba(217,165,160,0.16), transparent 45%),
+      radial-gradient(circle at 5% 90%, rgba(47,111,106,0.10), transparent 45%);
+  }
+  .hero-grid{
+    display:flex;
+    flex-wrap:wrap;
+    column-gap:56px;
+    row-gap:36px;
+    align-items:center;
+  }
+  .hero-text{flex:1.05 1 480px;order:1;min-width:280px;}
+  .hero-photo-wrap{flex:0.95 1 380px;order:2;min-width:260px;}
+  .hero .stat-row{flex:1 1 100%;order:3;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--primary-light);color:var(--primary-dark);
+    font-size:13px;font-weight:700;padding:8px 16px;border-radius:999px;
+    margin-bottom:22px;
+  }
+  .eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--primary);}
+  .hero h1{font-size:clamp(32px,4.4vw,50px);margin-bottom:14px;}
+  .hero h1 em{font-style:normal;color:var(--primary);}
+  .hero .subtitle{font-size:19px;color:var(--text-soft);margin-bottom:8px;font-weight:600;}
+  .hero .desc{font-size:16px;color:var(--text-soft);max-width:520px;margin-bottom:32px;}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;}
+  .stat-row{display:flex;gap:36px;flex-wrap:wrap;}
+  .stat b{display:block;font-family:'Lora',serif;font-size:26px;color:var(--primary-dark);}
+  .stat span{font-size:13px;color:var(--text-soft);}
+
+  .hero-photo-wrap{position:relative;}
+  .photo-frame{
+    position:relative;z-index:1;
+    border-radius:24px;
+    overflow:hidden;
+    background:linear-gradient(160deg,var(--primary-light),var(--accent-soft));
+    box-shadow:var(--shadow);
+  }
+  .photo-frame::after{content:'';display:block;padding-top:105%;}
+  .photo-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;}
+  .photo-placeholder{
+    position:absolute;inset:0;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    color:var(--primary-dark);gap:10px;text-align:center;padding:20px;
+  }
+  .photo-placeholder svg{opacity:.55;}
+  .photo-placeholder span{font-size:13px;color:var(--text-soft);font-weight:600;max-width:220px;}
+  .badge-float{
+    position:absolute;bottom:4%;left:-8px;z-index:2;
+    background:#fff;border-radius:16px;padding:16px 20px;
+    box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;
+    max-width:230px;
+  }
+  .badge-float .ic{
+    width:38px;height:38px;border-radius:10px;background:var(--accent-soft);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .badge-float b{display:block;font-size:14px;color:var(--primary-dark);font-family:'Lora',serif;}
+  .badge-float span{font-size:12px;color:var(--text-soft);}
+
+  /* TRUST STRIP */
+  .trust-strip{
+    background:var(--primary-dark);
+    color:#fff;
+    padding:20px 0;
+  }
+  .trust-strip .container{
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;
+  }
+  .trust-item{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;opacity:.95;}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:56px;align-items:start;}
+  .about-photo-wrap{position:relative;max-width:340px;}
+  .about-photo{
+    position:relative;z-index:1;
+    border-radius:20px;overflow:hidden;
+    background:linear-gradient(160deg,var(--accent-soft),var(--primary-light));
+    box-shadow:var(--shadow);
+  }
+  .about-photo::after{content:'';display:block;padding-top:120%;}
+  .about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;}
+  blockquote{
+    font-family:'Lora',serif;font-style:italic;font-size:20px;color:var(--primary-dark);
+    border-left:3px solid var(--primary);padding-left:22px;margin:28px 0;
+  }
+  .about-body p{color:var(--text-soft);margin-bottom:16px;font-size:16px;}
+  .tag-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;}
+  .tag{
+    background:var(--bg-soft);border:1px solid var(--line);color:var(--primary-dark);
+    padding:8px 16px;border-radius:999px;font-size:13.5px;font-weight:600;
+  }
+
+  /* SPECIALIZATION */
+  .spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+  .spec-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px;box-shadow:var(--shadow);
+  }
+  .spec-card .ic{
+    width:52px;height:52px;border-radius:14px;background:var(--primary-light);
+    display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--primary);
+  }
+  .spec-card h3{font-size:20px;margin-bottom:10px;}
+  .spec-card p{color:var(--text-soft);font-size:15px;}
+
+  /* PRICING */
+  .pricing-section{background:var(--bg-soft);}
+  .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .price-card{
+    background:var(--card);border-radius:var(--radius);padding:34px 28px;
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    display:flex;flex-direction:column;
+    position:relative;
+  }
+  .price-card.featured{border:2px solid var(--primary);}
+  .price-card .ribbon{
+    position:absolute;top:-13px;left:28px;background:var(--primary);color:#fff;
+    font-size:11.5px;font-weight:700;padding:5px 14px;border-radius:999px;letter-spacing:.04em;
+  }
+  .price-card h3{font-size:18px;margin-bottom:6px;}
+  .price-card .price{
+    font-family:'Lora',serif;font-size:34px;color:var(--primary-dark);margin:14px 0 4px;
+  }
+  .price-card .price small{font-size:15px;font-weight:500;color:var(--text-soft);}
+  .price-card .uah{font-size:14px;color:var(--text-soft);margin-bottom:20px;}
+  .price-card ul{list-style:none;margin-bottom:26px;flex:1;}
+  .price-card li{
+    font-size:14.5px;color:var(--text-soft);padding:8px 0;
+    border-top:1px solid var(--line);display:flex;gap:10px;align-items:flex-start;
+  }
+  .price-card li:first-child{border-top:none;}
+  .price-card li::before{content:'✓';color:var(--primary);font-weight:700;flex-shrink:0;}
+
+  /* EXPERIENCE / EDUCATION TABS */
+  .exp-wrap{display:grid;grid-template-columns:280px 1fr;gap:40px;}
+  .exp-tabs{display:flex;flex-direction:column;gap:6px;}
+  .exp-tab{
+    text-align:left;background:none;border:none;padding:14px 18px;border-radius:12px;
+    font-family:'Manrope',sans-serif;font-size:15px;font-weight:700;color:var(--text-soft);
+    cursor:pointer;display:flex;align-items:center;justify-content:space-between;
+    transition:background .15s ease,color .15s ease;
+  }
+  .exp-tab.active,.exp-tab:hover{background:var(--primary-light);color:var(--primary-dark);}
+  .exp-panels{position:relative;}
+  .exp-panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow);}
+  .exp-panel.active{display:block;animation:fade .35s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+  .exp-panel ul{list-style:none;}
+  .exp-panel li{
+    padding:14px 0;border-top:1px solid var(--line);font-size:15.5px;color:var(--text-soft);
+    display:flex;gap:14px;
+  }
+  .exp-panel li:first-child{border-top:none;padding-top:0;}
+  .exp-panel li .dot{
+    width:8px;height:8px;border-radius:50%;background:var(--primary);margin-top:8px;flex-shrink:0;
+  }
+  .exp-panel li b{color:var(--text);}
+
+  /* GALLERY */
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+  }
+  .gallery-tile{
+    position:relative;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    background:var(--bg-soft);
+    cursor:pointer;
+  }
+  .gallery-tile::after{content:'';display:block;padding-top:100%;}
+  .gallery-tile img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    transition:transform .35s ease;
+  }
+  .gallery-tile:hover img{transform:scale(1.06);}
+
+  /* LIGHTBOX */
+  .lightbox{
+    position:fixed;inset:0;z-index:1000;
+    background:rgba(20,10,18,0.88);
+    display:none;align-items:center;justify-content:center;
+    padding:40px;
+  }
+  .lightbox.open{display:flex;}
+  .lightbox img{
+    max-width:min(90vw,900px);max-height:85vh;
+    width:auto;height:auto;
+    border-radius:14px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.4);
+  }
+  .lightbox-close{
+    position:absolute;top:24px;right:28px;
+    width:44px;height:44px;border-radius:50%;
+    background:rgba(255,255,255,0.12);border:none;color:#fff;
+    font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+    transition:background .15s ease;
+  }
+  .lightbox-close:hover{background:rgba(255,255,255,0.24);}
+  .lightbox-nav{
+    position:absolute;top:50%;transform:translateY(-50%);
+    width:48px;height:48px;border-radius:50%;
+    background:rgba(255,255,255,0.12);border:none;color:#fff;
+    font-size:24px;line-height:1;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;
+    transition:background .15s ease;
+  }
+  .lightbox-nav:hover{background:rgba(255,255,255,0.24);}
+  .lightbox-prev{left:16px;}
+  .lightbox-next{right:16px;}
+
+  /* REVIEWS */
+  .reviews-section{background:var(--primary-dark);color:#fff;}
+  .reviews-section .section-label{color:var(--accent);}
+  .reviews-section .section-title{color:#fff;}
+  .reviews-section .section-intro{color:rgba(255,255,255,0.72);}
+  .review-shots-grid{column-count:3;column-gap:20px;}
+  .review-shot{
+    break-inside:avoid;margin-bottom:20px;
+    background:#fff;border-radius:14px;overflow:hidden;
+    box-shadow:0 10px 26px rgba(0,0,0,0.22);
+    cursor:pointer;
+    transition:transform .2s ease;
+  }
+  .review-shot:hover{transform:translateY(-3px);}
+  .review-shot img{width:100%;height:auto;display:block;}
+  .review-shot-placeholder{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:10px;padding:44px 20px;color:var(--primary-dark);
+    background:linear-gradient(160deg,var(--primary-light),var(--accent-soft));
+  }
+  .review-shot-placeholder svg{opacity:.5;}
+  .review-shot-placeholder span{font-size:12.5px;color:var(--text-soft);font-weight:600;}
+
+  /* CTA */
+  .cta-section{
+    background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+    color:#fff;text-align:center;padding:76px 0;
+  }
+  .cta-section h2{color:#fff;font-size:clamp(26px,3.4vw,36px);margin-bottom:16px;}
+  .cta-section p{color:rgba(255,255,255,0.82);max-width:520px;margin:0 auto 32px;font-size:16px;}
+  .cta-section .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:none;}
+  .cta-section .btn-primary:hover{background:var(--accent-soft);}
+
+  /* FOOTER */
+  footer{background:var(--bg-soft);padding:44px 0 28px;border-top:1px solid var(--line);}
+  .footer-grid{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;margin-bottom:24px;}
+  .footer-links{display:flex;gap:26px;flex-wrap:wrap;}
+  .footer-links a{font-size:14px;color:var(--text-soft);font-weight:600;}
+  .footer-links a:hover{color:var(--primary-dark);}
+  .footer-bottom{
+    border-top:1px solid var(--line);padding-top:20px;
+    font-size:13px;color:var(--text-soft);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+  }
+
+  @media(max-width:1100px){
+    .logo small{display:none;}
+    nav.links{
+      position:fixed;top:66px;left:0;right:0;
+      background:var(--bg);flex-direction:column;align-items:flex-start;
+      padding:20px 24px;border-bottom:1px solid var(--line);
+      display:none;gap:18px;box-shadow:var(--shadow);
+    }
+    nav.links.open{display:flex;}
+    .burger{display:flex;}
+    .nav-cta .btn{display:none;}
+    .review-shots-grid{column-count:2;column-gap:18px;}
+    .gallery-grid{grid-template-columns:repeat(3,1fr);}
+  }
+
+  @media(max-width:900px){
+    section{padding:64px 0;}
+    .hero-grid{row-gap:32px;}
+    .hero-text,.hero-photo-wrap{flex-basis:100%;}
+    .about-grid,.exp-wrap{grid-template-columns:1fr;}
+    .about-photo-wrap{max-width:280px;margin:0 auto;}
+    .hero-photo-wrap{max-width:100%;margin:0 auto;}
+    .spec-grid,.price-grid{grid-template-columns:1fr;}
+    .gallery-grid{grid-template-columns:repeat(2,1fr);gap:12px;}
+    .exp-tabs{flex-direction:row;overflow-x:auto;}
+    .badge-float{display:none;}
+    .footer-grid,.footer-bottom{flex-direction:column;align-items:flex-start;}
+  }
+
+  @media(max-width:640px){
+    .review-shots-grid{column-count:1;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <a href="#top" class="logo">
+      <span class="logo-mark">ОЛ</span>
+      <span class="logo-text">Ольга Логвінова<small>Імунолог · Пульмонолог</small></span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#about">Про мене</a>
+      <a href="#specialization">Спеціалізація</a>
+      <a href="#pricing">Консультації</a>
+      <a href="#experience">Досвід і освіта</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#reviews">Відгуки</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#pricing" class="btn btn-outline">Ціни</a>
+      <a href="https://www.instagram.com/dr.logvinova/?hl=de" target="_blank" rel="noopener" class="btn btn-primary">Записатись</a>
+      <button class="burger" id="burgerBtn" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow">Консультації по всьому світу — онлайн</span>
+      <h1>Ольга Логвінова —<br><em>лікар імунолог-пульмонолог</em></h1>
+      <p class="subtitle">Доктор медичних наук · Засновниця МЦ «Планета Педіатрія»</p>
+      <p class="desc">Допомагаю дітям і дорослим у профілактиці та лікуванні астми, атопічного дерматиту та інших імунологічних станів. Підтримую доказову медицину — без зайвих призначень і залякувань.</p>
+      <div class="hero-cta">
+        <a href="https://www.instagram.com/dr.logvinova/?hl=de" target="_blank" rel="noopener" class="btn btn-primary">Записатись на консультацію</a>
+        <a href="#experience" class="btn btn-outline">Досвід та освіта</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="photo-frame">
+        <img src="images/olga-hero.jpg" alt="Ольга Логвінова, лікар імунолог-пульмонолог" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder" style="display:none;">
+          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+          <span>Фото Ольги Леонідівни<br>images/olga-hero.jpg</span>
+        </div>
+      </div>
+    </div>
+    <div class="stat-row">
+      <div class="stat"><b>5700+</b><span>пацієнтів у світі</span></div>
+      <div class="stat"><b>17 років</b><span>практики</span></div>
+      <div class="stat"><b>76</b><span>наукових публікацій</span></div>
+      <div class="stat"><b>4</b><span>власні патенти</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="container">
+    <div class="trust-item">👩‍⚕️ Доктор медичних наук</div>
+    <div class="trust-item">🌍 Консультації в будь-якій країні</div>
+    <div class="trust-item">🏅 Член EAACI</div>
+    <div class="trust-item">📚 13 років у ОДКЛ №1 (Харків)</div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-photo-wrap">
+      <div class="about-photo">
+        <img src="images/olga%202.jpg" alt="Ольга Логвінова" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder" style="display:none;">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+          <span>images/olga 2.jpg</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-body">
+      <span class="section-label">Про лікаря</span>
+      <h2 class="section-title">Ольга Леонідівна Логвінова</h2>
+      <p>Лікар імунолог-пульмонолог, доктор медичних наук, мама, дружина та засновниця медичного центру «Планета Педіатрія». Понад 17 років практики та більше 5700 пацієнтів з усього світу.</p>
+      <blockquote>«Підтримую доказове лікування — без зайвих призначень, зрозумілою мовою.»</blockquote>
+      <p>13 років працювала в ОДКЛ №1 (м. Харків), була доцентом та викладачем кафедри педіатрії та неонатології №1 для українських та іноземних студентів. З 2019 року заснувала МЦ «Планета Педіатрія», де наразі веде онлайн-прийом пацієнтів з усього світу.</p>
+      <div class="tag-row">
+        <span class="tag">Доктор медичних наук</span>
+        <span class="tag">4 патенти на лікування</span>
+        <span class="tag">76 наукових публікацій</span>
+        <span class="tag">17 років практики</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="specialization" class="pricing-section">
+  <div class="container">
+    <span class="section-label">Спеціалізація</span>
+    <h2 class="section-title">У чому я допомагаю</h2>
+    <p class="section-intro">Профілактика та лікування імунологічних і респіраторних станів у дітей та дорослих, побудоване на принципах доказової медицини.</p>
+    <div class="spec-grid">
+      <div class="spec-card">
+        <div class="ic">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 4v6a6 6 0 0 0 12 0V4"/><path d="M6 4H4M18 4h2"/><circle cx="19" cy="17" r="3"/></svg>
+        </div>
+        <h3>Бронхіальна астма</h3>
+        <p>Діагностика, профілактика та довготривалий контроль астми у дітей і дорослих за міжнародними протоколами.</p>
+      </div>
+      <div class="spec-card">
+        <div class="ic">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21c-4-2.5-8-6-8-11a8 8 0 0 1 16 0c0 5-4 8.5-8 11z"/></svg>
+        </div>
+        <h3>Атопічний дерматит</h3>
+        <p>Індивідуальний підхід до лікування та профілактики атопічного дерматиту й алергічних станів шкіри.</p>
+      </div>
+      <div class="spec-card">
+        <div class="ic">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        </div>
+        <h3>Часті бронхіти та інфекції</h3>
+        <p>Пошук справжніх причин рецидивуючих респіраторних захворювань та складання плану профілактики.</p>
+      </div>
+      <div class="spec-card">
+        <div class="ic">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+        </div>
+        <h3>Алергологічні консультації</h3>
+        <p>Оцінка алергологічного статусу, диференційна діагностика та підбір ефективної терапії.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="container">
+    <span class="section-label">Консультації</span>
+    <h2 class="section-title">Прозорі ціни на прийом</h2>
+    <p class="section-intro">Онлайн-консультації доступні для пацієнтів у будь-якій країні світу. Оплата у євро або гривні.</p>
+    <div class="price-grid">
+      <div class="price-card featured">
+        <span class="ribbon">Найпопулярніше</span>
+        <h3>Первинна консультація</h3>
+        <div class="price">25€ <small>/ первинний прийом</small></div>
+        <div class="uah">≈ 980 грн</div>
+        <ul>
+          <li>Детальний збір анамнезу</li>
+          <li>Аналіз наявних обстежень</li>
+          <li>Індивідуальний план дій</li>
+          <li>Відповіді на всі запитання</li>
+        </ul>
+        <a href="https://www.instagram.com/dr.logvinova/?hl=de" target="_blank" rel="noopener" class="btn btn-primary">Записатись</a>
+      </div>
+      <div class="price-card">
+        <h3>Повторна консультація</h3>
+        <div class="price">15€ <small>/ повторний прийом</small></div>
+        <div class="uah">≈ 780 грн</div>
+        <ul>
+          <li>Оцінка динаміки лікування</li>
+          <li>Корекція терапії за потреби</li>
+          <li>Короткий формат прийому</li>
+        </ul>
+        <a href="https://www.instagram.com/dr.logvinova/?hl=de" target="_blank" rel="noopener" class="btn btn-outline">Записатись</a>
+      </div>
+      <div class="price-card">
+        <h3>Консультація для лікарів</h3>
+        <div class="price">30€ <small>/ консультація</small></div>
+        <div class="uah">≈ 1200 грн</div>
+        <ul>
+          <li>Розбір складних клінічних випадків</li>
+          <li>Обмін професійним досвідом</li>
+          <li>Погляд на доказові протоколи</li>
+        </ul>
+        <a href="https://www.instagram.com/dr.logvinova/?hl=de" target="_blank" rel="noopener" class="btn btn-outline">Записатись</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="pricing-section">
+  <div class="container">
+    <span class="section-label">Кваліфікація</span>
+    <h2 class="section-title">Досвід, освіта та публікації</h2>
+    <p class="section-intro">17 років клінічної практики, викладацька діяльність та наукова робота — фундамент кожної консультації.</p>
+    <div class="exp-wrap">
+      <div class="exp-tabs" id="expTabs">
+        <button class="exp-tab active" data-tab="education">Освіта</button>
+        <button class="exp-tab" data-tab="diplomas">Дипломи і патенти</button>
+        <button class="exp-tab" data-tab="experience">Досвід</button>
+        <button class="exp-tab" data-tab="publications">Публікації, ЗМІ</button>
+      </div>
+      <div class="exp-panels">
+        <div class="exp-panel active" id="panel-education">
+          <ul>
+            <li><span class="dot"></span><span>Закінчила <b>ХНМУ у 2001 році</b> за спеціальністю «Лікувальна справа»</span></li>
+            <li><span class="dot"></span><span>Понад <b>37 семінарів та конференцій</b> підвищення кваліфікації в Україні та за кордоном (Рим, Мілан, Брюссель)</span></li>
+          </ul>
+        </div>
+        <div class="exp-panel" id="panel-diplomas">
+          <ul>
+            <li><span class="dot"></span><span><b>Доктор медичних наук</b></span></li>
+            <li><span class="dot"></span><span>Заснувала <b>4 патенти</b> на лікування</span></li>
+            <li><span class="dot"></span><span>Член <b>Європейської академії алергології та клінічної імунології (EAACI)</b></span></li>
+          </ul>
+        </div>
+        <div class="exp-panel" id="panel-experience">
+          <ul>
+            <li><span class="dot"></span><span><b>13 років</b> досвіду в ОДКЛ №1 (м. Харків)</span></li>
+            <li><span class="dot"></span><span>Доцент кафедри педіатрії та неонатології №1 (до 2022 р.)</span></li>
+            <li><span class="dot"></span><span>Викладач кафедри педіатрії та неонатології №1 для іноземних та українських студентів (до 2022 р.)</span></li>
+            <li><span class="dot"></span><span>З <b>2019 року</b> заснувала МЦ «Планета Педіатрія». Наразі веде онлайн-прийом</span></li>
+          </ul>
+        </div>
+        <div class="exp-panel" id="panel-publications">
+          <ul>
+            <li><span class="dot"></span><span><b>76</b> наукових публікацій</span></li>
+            <li><span class="dot"></span><span>Публікація в журналі <b>«Clutch»</b></span></li>
+            <li><span class="dot"></span><span>Інтерв'ю та експертна оцінка для харківських телеканалів, виступи у програмі <b>«Ранок»</b></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <span class="section-label">Галерея</span>
+    <h2 class="section-title">Фото з практики</h2>
+    <p class="section-intro">Ольга Леонідівна та медичний центр «Планета Педіатрія» — трохи більше про те, як проходять консультації.</p>
+    <div class="gallery-grid">
+      <div class="gallery-tile"><img src="images/gallery/gallery-1.png" alt="Ольга Логвінова, лікар імунолог-пульмонолог" loading="lazy"></div>
+      <div class="gallery-tile"><img src="images/gallery/gallery-2.png" alt="Ольга Логвінова, лікар імунолог-пульмонолог" loading="lazy"></div>
+      <div class="gallery-tile"><img src="images/gallery/gallery-3.png" alt="Ольга Логвінова, лікар імунолог-пульмонолог" loading="lazy"></div>
+      <div class="gallery-tile"><img src="images/gallery/gallery-4.png" alt="Ольга Логвінова, лікар імунолог-пульмонолог" loading="lazy"></div>
+      <div class="gallery-tile"><img src="images/gallery/gallery-5.png" alt="Ольга Логвінова, лікар імунолог-пульмонолог" loading="lazy"></div>
+      <div class="gallery-tile"><img src="images/gallery/gallery-6.png" alt="Ольга Логвінова, лікар імунолог-пульмонолог" loading="lazy"></div>
+      <div class="gallery-tile"><img src="images/gallery/gallery-7.png" alt="Ольга Логвінова, лікар імунолог-пульмонолог" loading="lazy"></div>
+      <div class="gallery-tile"><img src="images/gallery/gallery-8.png" alt="Ольга Логвінова, лікар імунолог-пульмонолог" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews-section">
+  <div class="container">
+    <span class="section-label">Відгуки</span>
+    <h2 class="section-title">Що кажуть пацієнти</h2>
+    <p class="section-intro">Реальні відгуки родин, які довірили здоров'я своїх дітей Ользі Леонідівні.</p>
+    <div class="review-shots-grid">
+      <div class="review-shot">
+        <img src="images/reviews/review-1.png" alt="Відгук пацієнтки" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="review-shot-placeholder" style="display:none;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+          <span>images/reviews/review-1.png</span>
+        </div>
+      </div>
+      <div class="review-shot">
+        <img src="images/reviews/review-2.png" alt="Відгук пацієнтки" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="review-shot-placeholder" style="display:none;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+          <span>images/reviews/review-2.png</span>
+        </div>
+      </div>
+      <div class="review-shot">
+        <img src="images/reviews/review-3.png" alt="Відгук пацієнтки" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="review-shot-placeholder" style="display:none;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+          <span>images/reviews/review-3.png</span>
+        </div>
+      </div>
+      <div class="review-shot">
+        <img src="images/reviews/review-4.png" alt="Відгук пацієнтки" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="review-shot-placeholder" style="display:none;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+          <span>images/reviews/review-4.png</span>
+        </div>
+      </div>
+      <div class="review-shot">
+        <img src="images/reviews/review-5.png" alt="Відгук пацієнтки" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="review-shot-placeholder" style="display:none;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+          <span>images/reviews/review-5.png</span>
+        </div>
+      </div>
+      <div class="review-shot">
+        <img src="images/reviews/review-6.png" alt="Відгук пацієнтки" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="review-shot-placeholder" style="display:none;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+          <span>images/reviews/review-6.png</span>
+        </div>
+      </div>
+      <div class="review-shot">
+        <img src="images/reviews/review-7.png" alt="Відгук пацієнтки" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="review-shot-placeholder" style="display:none;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+          <span>images/reviews/review-7.png</span>
+        </div>
+      </div>
+      <div class="review-shot">
+        <img src="images/reviews/review-8.png" alt="Відгук пацієнтки" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="review-shot-placeholder" style="display:none;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l4-4 4 4 6-6 4 4"/></svg>
+          <span>images/reviews/review-8.png</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section" id="contact">
+  <div class="container">
+    <h2>Готові порадитись щодо здоров'я вашої дитини?</h2>
+    <p>Онлайн-консультації доступні для пацієнтів з будь-якої країни. Напишіть — і ми підберемо зручний час прийому.</p>
+    <a href="https://www.instagram.com/dr.logvinova/?hl=de" target="_blank" rel="noopener" class="btn btn-primary">Написати та записатись</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <a href="#top" class="logo">
+        <span class="logo-mark">ОЛ</span>
+        <span>Ольга Логвінова<small>Імунолог · Пульмонолог</small></span>
+      </a>
+      <div class="footer-links">
+        <a href="#about">Про мене</a>
+        <a href="#pricing">Консультації</a>
+        <a href="#experience">Досвід</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#contact">Контакти</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>ФОП Логвінова Ольга Леонідівна © 2026</span>
+      <a href="http://drlogvinova.com/privacypolicy">Політика конфіденційності та захисту персональних даних</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Закрити">✕</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Попереднє">‹</button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Наступне">›</button>
+</div>
+
+<script>
+  document.getElementById('burgerBtn').addEventListener('click', function(){
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+  document.querySelectorAll('.links a').forEach(function(a){
+    a.addEventListener('click', function(){
+      document.getElementById('navLinks').classList.remove('open');
+    });
+  });
+  document.querySelectorAll('.exp-tab').forEach(function(tab){
+    tab.addEventListener('click', function(){
+      document.querySelectorAll('.exp-tab').forEach(function(t){t.classList.remove('active');});
+      document.querySelectorAll('.exp-panel').forEach(function(p){p.classList.remove('active');});
+      tab.classList.add('active');
+      document.getElementById('panel-' + tab.dataset.tab).classList.add('active');
+    });
+  });
+
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightboxImg');
+  var activeSet = [];
+  var activeIndex = 0;
+
+  function toImageSet(selector){
+    return Array.prototype.map.call(document.querySelectorAll(selector), function(img){
+      return {src: img.getAttribute('src'), alt: img.getAttribute('alt')};
+    });
+  }
+  var galleryImages = toImageSet('.gallery-tile img');
+  var reviewImages = toImageSet('.review-shot img');
+
+  function showLightboxImage(){
+    var item = activeSet[activeIndex];
+    if(!item) return;
+    lightboxImg.src = item.src;
+    lightboxImg.alt = item.alt || '';
+  }
+  function openLightboxAt(set, index){
+    activeSet = set;
+    activeIndex = index;
+    showLightboxImage();
+    lightbox.classList.add('open');
+  }
+  function closeLightbox(){
+    lightbox.classList.remove('open');
+    lightboxImg.src = '';
+  }
+  function navLightbox(dir){
+    if(!activeSet.length) return;
+    activeIndex = (activeIndex + dir + activeSet.length) % activeSet.length;
+    showLightboxImage();
+  }
+  document.querySelectorAll('.gallery-tile img').forEach(function(img, i){
+    img.addEventListener('click', function(){
+      openLightboxAt(galleryImages, i);
+    });
+  });
+  document.querySelectorAll('.review-shot img').forEach(function(img, i){
+    img.addEventListener('click', function(){
+      openLightboxAt(reviewImages, i);
+    });
+  });
+  document.getElementById('lightboxPrev').addEventListener('click', function(e){
+    e.stopPropagation();
+    navLightbox(-1);
+  });
+  document.getElementById('lightboxNext').addEventListener('click', function(e){
+    e.stopPropagation();
+    navLightbox(1);
+  });
+  document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', function(e){
+    if(e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener('keydown', function(e){
+    if(!lightbox.classList.contains('open')) return;
+    if(e.key === 'Escape') closeLightbox();
+    if(e.key === 'ArrowLeft') navLightbox(-1);
+    if(e.key === 'ArrowRight') navLightbox(1);
+  });
+
+</script>
+
+</body>
+</html>
